@@ -1,3 +1,5 @@
+<img width="1803" height="766" alt="Screenshot 2026-12-25 112912" src="https://github.com/user-attachments/assets/47d99c7d-5edf-4815-a307-19126d89f061" />
+<img width="1917" height="887" alt="Screenshot 2026-12-25 112006" src="https://github.com/user-attachments/assets/d1bef84f-2214-472a-a4e2-ef24053c1080" />
 # 🏥 Hospital Multilingual RAG System
 
 An offline, privacy-preserving **Retrieval-Augmented Generation (RAG)** web application built with **Streamlit**, **FAISS**, **SQLite**, and **Ollama (`gemma3:4b`)**. It answers hospital and patient-facing inquiries strictly in the language of the user's query—**English**, **Sinhala (සිංහල)**, or **Tamil (தமிழ்)**—without relying on external cloud APIs.
