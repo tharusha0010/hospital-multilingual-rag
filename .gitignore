@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+hospital.db
+hospital_faiss.index
+hospital_chunks.json
