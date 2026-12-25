@@ -1,0 +1,12 @@
+ollama
+faiss-cpu
+sentence-transformers
+streamlit
+pandas
+numpy
+scikit-learn
+tqdm
+langchain
+langchain-community
+langchain-ollama
+ipykernel
